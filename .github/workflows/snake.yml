@@ -1,0 +1,33 @@
+name: Generate snake animation
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#111111&color_dots=#ebecee,#d0d3d8,#a9aeb6,#7b818b,#4b505a
+            dist/github-snake-dark.svg?color_snake=#ffffff&color_dots=#15171b,#272b32,#3f444d,#646a75,#8f95a0
+
+      - name: Publish to output branch
+        run: |
+          cd dist
+          git init -q
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -b output
+          git add .
+          git commit -q -m "chore: update snake animation"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" output
