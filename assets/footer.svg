@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 110" width="830" height="110" role="img" aria-labelledby="t d">
+<title id="t">Gracias por visitar mi perfil</title><desc id="d">Pie de página: una terminal que muestra gracias por visitar mi perfil con un cursor parpadeante.</desc>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.blink{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion: reduce){
+.blink{animation:none}
+}
+</style>
+<defs></defs>
+<rect width="830" height="110" rx="12" fill="#060607"/>
+<text x="40" y="62" font-size="19" fill="#7c828c" style="font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace" textLength="125.4" lengthAdjust="spacing">~/nicolas $</text>
+<text x="176.8" y="62" font-size="19" fill="#ededed" style="font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace" textLength="410.4" lengthAdjust="spacing">echo "gracias por visitar mi perfil"</text>
+<g class="blink"><rect x="593.2" y="44" width="10" height="23" fill="#ff4d5e"/></g>
+<rect x=".5" y=".5" width="829" height="109" rx="11.5" fill="none" stroke="#1a1d23"/>
+</svg>

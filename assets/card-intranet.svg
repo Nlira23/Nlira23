@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="400" height="200" role="img" aria-labelledby="t d">
+<title id="t">Intranet corporativa</title><desc id="d">Tarjeta de proyecto: Integra ventas, servicio técnico, TI, calidad y gerencia en una sola plataforma. Tecnologías: Go · Angular · PostgreSQL</desc>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+
+@media (prefers-reduced-motion: reduce){
+/* sin movimiento */
+}
+</style>
+<defs></defs>
+<rect width="400" height="200" rx="12" fill="#0b0c0e"/>
+<text x="28" y="38" font-size="12" fill="#7c828c" style="font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace">intranet.go</text>
+<text x="372" y="38" text-anchor="end" font-size="11.5" fill="#7c828c" style="font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace">En desarrollo</text>
+<line x1="28" y1="52" x2="372" y2="52" stroke="#1a1d23"/>
+<text x="28" y="86" font-size="22" font-weight="600" fill="#ededed">Intranet corporativa</text>
+<text x="28" y="112" font-size="14.5" fill="#a1a6af">Integra ventas, servicio técnico, TI,</text><text x="28" y="134" font-size="14.5" fill="#a1a6af">calidad y gerencia en una sola plataforma.</text>
+<text x="28" y="174" font-size="12" fill="#7c828c" style="font-family:'Cascadia Mono',Consolas,'SFMono-Regular','Courier New',monospace">Go · Angular · PostgreSQL</text>
+<rect x="28" y="51" width="22" height="2" fill="#ff4d5e"/>
+<rect x=".5" y=".5" width="399" height="199" rx="11.5" fill="none" stroke="#23272f"/>
+</svg>

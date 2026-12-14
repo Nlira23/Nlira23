@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 48" width="320" height="48" role="img" aria-labelledby="t d">
+<title id="t">Ver mi trayectoria en LinkedIn</title><desc id="d">Botón que enlaza al perfil de LinkedIn de Nicolas Lira</desc>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+
+@media (prefers-reduced-motion: reduce){
+/* sin movimiento */
+}
+</style>
+<defs></defs>
+<rect x=".5" y=".5" width="319" height="47" rx="24" fill="#060607" stroke="#23272f"/>
+<circle cx="26" cy="24" r="4" fill="#ff4d5e"/>
+<text x="42" y="29.5" font-size="15" font-weight="600" fill="#ededed">Ver mi trayectoria en LinkedIn</text>
+<path d="M285 24 H297 M292 19 L297 24 L292 29" fill="none" stroke="#a1a6af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

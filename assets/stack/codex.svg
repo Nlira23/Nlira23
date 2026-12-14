@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 92 92" width="92" height="92" role="img" aria-label="Codex">
+<title>Codex</title>
+<rect x=".5" y=".5" width="91" height="91" rx="10" fill="#0b0c0e" stroke="#23272f"/>
+<g transform="translate(26 14)" fill="none" stroke="#e6e6e6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="8" width="32" height="26" rx="8" stroke-width="2.2"/><path d="M10 16 L17 21 L10 26" stroke-width="2.6"/><path d="M20 27 H27" stroke-width="2.6"/><path d="M35 3 L36.4 7.6 L41 9 L36.4 10.4 L35 15 L33.6 10.4 L29 9 L33.6 7.6 Z" fill="#e6e6e6" stroke="none"/></g>
+<text x="46" y="78" text-anchor="middle" font-size="11" font-weight="500" fill="#a1a6af" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">Codex</text>
+</svg>
